@@ -714,11 +714,11 @@ public class AssetGenerator {
         arms(bar, 1.4, -150, 20, -25);
         arms(bar, 3.2, -40, 0, -10);
         arms(bar, 4.0, 0, 0, 0);
-        double[] ts = {1.5, 1.9, 2.3, 2.7};
+        double[] hitTimes = {1.5, 1.9, 2.3, 2.7};
         int[] order = {0, 2, 1, 3};
         for (int k = 0; k < 4; k++) {
             int i = order[k];
-            double s = ts[k];
+            double s = hitTimes[k];
             bar.r(BA[i], s - 0.1, -150, 0, 20 * out(i)).r(BA[i], s + 0.08, -10, 0, 6 * out(i)).r(BA[i], s + 0.35, -40, 0, 0);
             bar.r(BAF[i], s + 0.08, 12, 0, 0).r(BAF[i], s + 0.35, -10, 0, 0);
             bar.snd(s, "kesshura.slam", 1.0, 1.0).tl(s + 0.08, "slam;");
