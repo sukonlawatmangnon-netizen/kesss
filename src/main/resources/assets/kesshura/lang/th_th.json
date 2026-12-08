@@ -1,0 +1,21 @@
+{
+  "entity.kesshura.kesshura": "เคสชูระ: ราชาอสุระโลหิต",
+  "entity.kesshura.blood_arm": "แขนเลือด",
+  "item.kesshura.kesshura_spawn_egg": "ไข่เสก เคสชูระ",
+  "item.kesshura.blood_bead": "ลูกปัดสวดมนต์โลหิต",
+  "subtitles.kesshura.roar": "เคสชูระคำราม",
+  "subtitles.kesshura.slam": "แขนเลือดทุบพื้น",
+  "subtitles.kesshura.slash": "รอยฟันพระจันทร์เลือด",
+  "subtitles.kesshura.meteor": "อุกกาบาตเลือดระเบิด",
+  "subtitles.kesshura.rebirth": "เคสชูระเกิดใหม่ในกองเลือด",
+  "subtitles.kesshura.veil_break": "โล่ Blood Veil แตก",
+  "subtitles.kesshura.hurt": "เคสชูระบาดเจ็บ",
+  "subtitles.kesshura.death": "เคสชูระล้มลง",
+  "subtitles.kesshura.ambient": "เคสชูระคำราม",
+  "subtitles.kesshura.whoosh": "บางอย่างพุ่งผ่าน",
+  "subtitles.kesshura.tsunami": "คลื่นเลือดซัดมา",
+  "subtitles.kesshura.domain": "Crimson Domain ปรากฏ",
+  "subtitles.kesshura.spike": "หนามเลือดพุ่งขึ้น",
+  "subtitles.kesshura.telegraph": "พลังมืดรวมตัว",
+  "subtitles.kesshura.grasp": "แขนเลือดคว้าตัว"
+}

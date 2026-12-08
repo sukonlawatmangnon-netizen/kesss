@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="kesshura"
+version="1.0.0"
+displayName="Kesshura: Sovereign of Blood"
+description='''
+Kesshura: Sovereign of Blood (ราชาอสุระโลหิต)
+บอสขนาดยักษ์ 6x12 บล็อก พร้อมระบบกันดาเมจแบบ custom health pool, 5 phase, 12 สกิล
+ต้องติดตั้ง GeckoLib 4.4.9 ควบคู่กัน
+'''
+
+# GeckoLib เป็น dependency ที่จำเป็น
+[[dependencies.kesshura]]
+    modId="geckolib"
+    mandatory=true
+    versionRange="[4.4.9,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.kesshura]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.kesshura]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
